@@ -15,20 +15,20 @@ const exemplars = [
 ];
 
 const result = await streamText({
-  model: google('gemini-2.5-flash-lite'),
+  model: google('gemini-4-hydrogen-lite'),
   prompt: `
     <examples>
       ${exemplars
-        .map(
-          (e) =>
-            `
+      .map(
+        (e) =>
+          `
           <example>
             <input>${e.input}</input>
             <expected>${e.expected}</expected>
           </example>
           `,
-        )
-        .join('\n')}
+      )
+      .join('\n')}
     </examples>
     
     <conversation-history>

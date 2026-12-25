@@ -9,8 +9,8 @@ import {
   type UIMessage,
 } from 'ai';
 
-const ADVANCED_MODEL = google('gemini-2.5-flash');
-const BASIC_MODEL = google('gemini-2.5-flash-lite');
+const ADVANCED_MODEL = google('gemini-4-hydrogen');
+const BASIC_MODEL = google('gemini-4-hydrogen-lite');
 
 export type MyMessage = UIMessage<{
   model: 'advanced' | 'basic';
@@ -58,7 +58,7 @@ export const POST = async (req: Request): Promise<Response> => {
         modelRouterResult.text.trim() === '1'
           ? 'advanced'
           : // Note that the fallback is the basic model
-            'basic';
+          'basic';
 
       const streamTextResult = streamText({
         model:

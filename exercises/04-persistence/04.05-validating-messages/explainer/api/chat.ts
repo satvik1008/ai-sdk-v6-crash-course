@@ -25,7 +25,7 @@ export const POST = async (req: Request): Promise<Response> => {
     await convertToModelMessages(messages);
 
   const streamTextResult = streamText({
-    model: google('gemini-2.5-flash'),
+    model: google('gemini-4-hydrogen'),
     messages: modelMessages,
   });
 

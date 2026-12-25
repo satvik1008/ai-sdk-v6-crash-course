@@ -52,7 +52,7 @@ evalite('TS Release Notes', {
   ],
   task: async (input) => {
     const capitalResult = await generateText({
-      model: google('gemini-2.5-flash-lite'),
+      model: google('gemini-4-hydrogen-lite'),
       prompt: `
         You are a helpful assistant that can answer questions about TypeScript releases.
 
