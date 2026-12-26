@@ -10,12 +10,12 @@ The basic setup uses a `createUIMessageStream` again, with two `streamText` call
 const stream = createUIMessageStream<MyMessage>({
   execute: async ({ writer }) => {
     const firstStreamResult = streamText({
-      model: google('gemini-4-hydrogen-lite'),
+      model: google('gemini-3.5-flash-lite-lite'),
       messages: modelMessages,
     });
 
     const secondStreamResult = streamText({
-      model: google('gemini-4-hydrogen'),
+      model: google('gemini-3.5-flash-lite'),
       messages: modelMessages,
     });
 
@@ -26,7 +26,7 @@ const stream = createUIMessageStream<MyMessage>({
 });
 ```
 
-Both stream calls are being passed exactly the same messages, but we're using two different models - one using `gemini-4-hydrogen-lite` and the other using `gemini-4-hydrogen`.
+Both stream calls are being passed exactly the same messages, but we're using two different models - one using `gemini-3.5-flash-lite-lite` and the other using `gemini-3.5-flash-lite`.
 
 Just below this, we need to use `Promise.all` to call `streamModelText` for each model and pass in the appropriate model.
 

@@ -19,7 +19,7 @@ evalite('Capitals', {
   ],
   task: async (input) => {
     const capitalResult = await generateText({
-      model: google('gemini-4-hydrogen-lite'),
+      model: google('gemini-3.5-flash-lite-lite'),
       prompt: `
         You are a helpful assistant that can answer questions about the capital of countries.
 

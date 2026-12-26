@@ -58,7 +58,7 @@ const tools = {
 };
 
 const agent = new ToolLoopAgent({
-  model: google('gemini-4-hydrogen'),
+  model: google('gemini-3.5-flash-lite'),
   instructions: `
     You are a helpful assistant that can use a sandboxed file system to create, edit and delete files.
 

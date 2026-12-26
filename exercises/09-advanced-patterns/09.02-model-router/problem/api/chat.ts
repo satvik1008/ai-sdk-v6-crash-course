@@ -9,8 +9,8 @@ import {
   type UIMessage,
 } from 'ai';
 
-const ADVANCED_MODEL = google('gemini-4-hydrogen');
-const BASIC_MODEL = google('gemini-4-hydrogen-lite');
+const ADVANCED_MODEL = google('gemini-3.5-flash-lite');
+const BASIC_MODEL = google('gemini-3.5-flash-lite-lite');
 
 export type MyMessage = UIMessage<{
   model: 'advanced' | 'basic';

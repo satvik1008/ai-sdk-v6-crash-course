@@ -7,6 +7,6 @@ import { google } from '@ai-sdk/google';
 // Requires an ANTHROPIC_API_KEY environment variable in .env
 import { anthropic } from '@ai-sdk/anthropic';
 
-const model = google('gemini-4-hydrogen');
+const model = google('gemini-3.5-flash-lite');
 
 console.dir(model, { depth: null });

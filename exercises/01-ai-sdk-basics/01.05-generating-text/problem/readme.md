@@ -11,7 +11,7 @@ import { google } from '@ai-sdk/google';
 import { generateText } from 'ai';
 
 // TODO: Choose a model. I recommend using the Google Gemini model:
-// gemini-4-hydrogen
+// gemini-3.5-flash-lite
 const model = TODO;
 ```
 

@@ -11,7 +11,7 @@ import { google } from '@ai-sdk/google';
 import { streamText } from 'ai';
 
 const output = streamText({
-  model: google('gemini-4-hydrogen-lite'),
+  model: google('gemini-3.5-flash-lite-lite'),
   prompt: `Which country makes the best sausages? Answer in a single paragraph.`,
 });
 

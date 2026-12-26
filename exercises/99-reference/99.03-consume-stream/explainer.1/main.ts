@@ -4,7 +4,7 @@ import { streamText } from 'ai';
 console.log('Process starting...');
 
 const streamTextResult = streamText({
-  model: google('gemini-4-hydrogen'),
+  model: google('gemini-3.5-flash-lite'),
   prompt: 'Hello, world!',
   onFinish: () => {
     console.log('Stream finished!');

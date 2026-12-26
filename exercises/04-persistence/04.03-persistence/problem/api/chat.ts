@@ -38,7 +38,7 @@ export const POST = async (req: Request): Promise<Response> => {
   // TODO: wait for the stream to finish and append the
   // last message to the chat
   const result = streamText({
-    model: google('gemini-4-hydrogen'),
+    model: google('gemini-3.5-flash-lite'),
     messages: await convertToModelMessages(messages),
   });
 

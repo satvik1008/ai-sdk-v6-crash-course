@@ -17,7 +17,7 @@ export const POST = async (req: Request): Promise<Response> => {
 
   // TODO: pass the modelMessages to streamText
   const streamTextResult = streamText({
-    model: google('gemini-4-hydrogen'),
+    model: google('gemini-3.5-flash-lite'),
   });
 
   // TODO: create a UIMessageStream from the streamTextResult

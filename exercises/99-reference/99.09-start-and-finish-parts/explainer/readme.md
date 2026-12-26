@@ -46,7 +46,7 @@ We do this three times until we have three paragraphs. Here's the code for the f
 writeTextPart(writer, 'Paragraph 1: ');
 
 const firstParagraphResult = streamText({
-  model: google('gemini-4-hydrogen-lite'),
+  model: google('gemini-3.5-flash-lite-lite'),
   messages: [
     ...modelMessages,
     {

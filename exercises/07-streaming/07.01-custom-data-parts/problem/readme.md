@@ -45,7 +45,7 @@ The `writer` variable, a `UIMessageStreamWriter`, has two really important metho
 const stream = createUIMessageStream<MyMessage>({
   execute: async ({ writer }) => {
     const streamTextResult = streamText({
-      model: google('gemini-4-hydrogen'),
+      model: google('gemini-3.5-flash-lite'),
       messages: modelMessages,
     });
 
@@ -66,7 +66,7 @@ After consuming the first stream, we call `streamText` again to get a follow-up 
 
 ```ts
 const followupSuggestionsResult = streamText({
-  model: google('gemini-4-hydrogen'),
+  model: google('gemini-3.5-flash-lite'),
   messages: [
     ...modelMessages,
     {

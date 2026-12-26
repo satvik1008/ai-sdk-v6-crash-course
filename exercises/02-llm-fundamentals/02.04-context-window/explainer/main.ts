@@ -25,7 +25,7 @@ const tokens = tokenize(text);
 console.log(`Tokens length: ${tokens.length}`);
 
 await generateText({
-  model: google('gemini-4-hydrogen-lite'),
+  model: google('gemini-3.5-flash-lite-lite'),
   prompt: text,
   // NOTE: by default, the AI SDK retries the request 3 times
   // if it fails. We can prevent this by setting maxRetries to 0.

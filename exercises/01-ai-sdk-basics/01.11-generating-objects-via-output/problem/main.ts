@@ -2,7 +2,7 @@ import { google } from '@ai-sdk/google';
 import { streamText } from 'ai';
 import z from 'zod';
 
-const model = google('gemini-4-hydrogen');
+const model = google('gemini-3.5-flash-lite');
 
 const stream = streamText({
   model,

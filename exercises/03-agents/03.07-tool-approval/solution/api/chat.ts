@@ -37,7 +37,7 @@ export const POST = async (req: Request): Promise<Response> => {
   const { messages } = body;
 
   const result = streamText({
-    model: google('gemini-4-hydrogen'),
+    model: google('gemini-3.5-flash-lite'),
     messages: await convertToModelMessages(messages),
     system: `
       You are a helpful email assistant. You can send emails on behalf of the user.

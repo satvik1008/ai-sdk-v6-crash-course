@@ -22,7 +22,7 @@ import { devToolsMiddleware } from '@ai-sdk/devtools';
 import { wrapLanguageModel } from 'ai';
 
 const model = wrapLanguageModel({
-  model: google('gemini-4-hydrogen'),
+  model: google('gemini-3.5-flash-lite'),
   middleware: devToolsMiddleware(),
 });
 ```

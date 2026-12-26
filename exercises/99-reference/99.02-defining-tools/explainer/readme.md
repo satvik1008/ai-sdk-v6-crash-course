@@ -4,7 +4,7 @@ We're inside a `streamText` call here where we have a prompt saying, log the mes
 
 ```ts
 const result = streamText({
-  model: google('gemini-4-hydrogen'),
+  model: google('gemini-3.5-flash-lite'),
   prompt: 'Log the message "Hello, world!" to the console',
   tools: {
     // ...explained below

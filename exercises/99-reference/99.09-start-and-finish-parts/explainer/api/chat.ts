@@ -47,7 +47,7 @@ export const POST = async (req: Request): Promise<Response> => {
       writeTextPart(writer, 'Paragraph 1: ');
 
       const firstParagraphResult = streamText({
-        model: google('gemini-4-hydrogen-lite'),
+        model: google('gemini-3.5-flash-lite-lite'),
         messages: [
           ...modelMessages,
           {
@@ -71,7 +71,7 @@ export const POST = async (req: Request): Promise<Response> => {
       writeTextPart(writer, 'Paragraph 2: ');
 
       const secondParagraphResult = streamText({
-        model: google('gemini-4-hydrogen-lite'),
+        model: google('gemini-3.5-flash-lite-lite'),
         messages: [
           ...modelMessages,
           {
@@ -96,7 +96,7 @@ export const POST = async (req: Request): Promise<Response> => {
       writeTextPart(writer, 'Paragraph 3: ');
 
       const thirdParagraphResult = streamText({
-        model: google('gemini-4-hydrogen-lite'),
+        model: google('gemini-3.5-flash-lite-lite'),
         messages: [
           ...modelMessages,
           {

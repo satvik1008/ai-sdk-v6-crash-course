@@ -33,7 +33,7 @@ export const attributionToChainOfThoughtPaper = createScorer<
   name: 'Attribution',
   scorer: async ({ input, output }) => {
     const result = await generateObject({
-      model: google('gemini-4-hydrogen'),
+      model: google('gemini-3.5-flash-lite'),
       system: ATTRIBUTION_PROMPT,
       messages: TODO, // TODO: Pass the chain of thought paper, the question and the answer given
       schema: TODO, // TODO: Define the schema for the response

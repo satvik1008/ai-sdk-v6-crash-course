@@ -37,7 +37,7 @@ if (!rawContent) {
 }
 
 const result = await streamText({
-  model: google('gemini-4-hydrogen-lite'),
+  model: google('gemini-3.5-flash-lite-lite'),
   prompt: `
     <task-context>
     You are a helpful assistant that summarizes the content of a URL.

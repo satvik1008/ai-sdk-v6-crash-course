@@ -13,7 +13,7 @@ export const POST = async (req: Request): Promise<Response> => {
   console.log('id', id);
 
   const result = streamText({
-    model: google('gemini-4-hydrogen'),
+    model: google('gemini-3.5-flash-lite'),
     messages: await convertToModelMessages(messages),
   });
 

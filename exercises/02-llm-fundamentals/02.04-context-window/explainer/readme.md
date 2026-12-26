@@ -43,7 +43,7 @@ However, we're expecting it to fail, so we're going to set it to zero:
 
 ```typescript
 await generateText({
-  model: google('gemini-4-hydrogen-lite'),
+  model: google('gemini-3.5-flash-lite-lite'),
   prompt: text,
   maxRetries: 0,
 });
